@@ -1,0 +1,6 @@
+{
+  "name": "Second Home",
+  "description": "More than a stay. It's your Second Home. A premium platform connecting tenants, professionals, and families with verified rental properties, co-living spaces, and home services.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
